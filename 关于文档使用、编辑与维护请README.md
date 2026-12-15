@@ -3,6 +3,8 @@ This is a project of a NUAA team
 
 # 编辑前请了解Markdown格式的编辑方式
 
+右上角outline(三根横线图标)可以查看Markdown大纲
+
 ## 天目启航项目组文档协作说明
 
 项目名称：检索增强生成系统的提示注入风险评估与防护研究
