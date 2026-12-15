@@ -1,13 +1,11 @@
-## Tianmu-Qihang-Project  
-This is a project of a NUAA team  
+这是该项目文档使用、编辑与维护的**指南**与**规范**
 
-# 编辑前请了解Markdown格式的编辑方式
+***编辑前请了解Markdown格式的编辑方式***
 
-右上角outline(三根横线图标)可以查看Markdown大纲
+右上角*outline*(三根横线图标)可以查看Markdown文件大纲
 
 ## 天目启航项目组文档协作说明
 
-项目名称：检索增强生成系统的提示注入风险评估与防护研究
 
 一、文件类型说明
 
